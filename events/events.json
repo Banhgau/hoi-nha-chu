@@ -1,29 +1,38 @@
 [
     {
-        "category":  "past",
-        "title":  "Hội nghị Nha chu Châu Á Thái Bình Dương lần thứ 15 (APSP 2024)",
-        "description":  "Hội nghị lần đầu tiên tổ chức tại Việt Nam.",
-        "image":  "apsp-2024.png",
-        "url":  "apsp-2024.html",
-        "date":  "2024"
+        "category": "past",
+        "title": "Hội nghị Khoa học và Triển lãm Răng Hàm Mặt Quốc tế VIDEC 2025",
+        "description": "21–23/08/2025 tại Trung tâm Hội nghị Quốc gia, Hà Nội. Chủ đề “Tiếp cận mới trong Nha khoa hiện đại”.",
+        "image": "videc-2025.jpg",
+        "url": "videc-2025.html",
+        "date": "21/08/2025",
+        "location": "Hà Nội"
     },
     {
-        "category":  "upcoming",
-        "title":  "Sự kiện sắp diễn ra (mẫu)",
-        "description":  "Nội dung minh họa, chưa phải thông báo chính thức.",
-        "image":  "poster.svg",
-        "url":  "su-kien-mau.html",
-        "date":  "Đang cập nhật",
-        "location":  "Đang cập nhật",
-        "registration":  "register.html"
+        "category": "past",
+        "title": "Hội nghị Nha chu Châu Á Thái Bình Dương lần thứ 15 (APSP 2024)",
+        "description": "Hội nghị lần đầu tiên tổ chức tại Việt Nam.",
+        "image": "apsp-2024.png",
+        "url": "apsp-2024.html",
+        "date": "2024"
     },
     {
-        "title":  "Lễ khai mạc Hội nghị khoa học và Triển lãm quốc tế Răng Hàm Mặt lần thứ X (VIDEC 10)",
-        "date":  "23/08/2017",
-        "location":  "Hà Nội",
-        "image":  "../news/videc-10.jpg",
-        "description":  "Lễ khai mạc VIDEC 10 tại Hà Nội ngày 23/08/2017.",
-        "url":  "../news/bai-viet-08.html",
-        "category":  "past"
+        "category": "upcoming",
+        "title": "Sự kiện sắp diễn ra (mẫu)",
+        "description": "Nội dung minh họa, chưa phải thông báo chính thức.",
+        "image": "poster.svg",
+        "url": "su-kien-mau.html",
+        "date": "Đang cập nhật",
+        "location": "Đang cập nhật",
+        "registration": "register.html"
+    },
+    {
+        "title": "Lễ khai mạc Hội nghị khoa học và Triển lãm quốc tế Răng Hàm Mặt lần thứ X (VIDEC 10)",
+        "date": "23/08/2017",
+        "location": "Hà Nội",
+        "image": "../news/videc-10.jpg",
+        "description": "Lễ khai mạc VIDEC 10 tại Hà Nội ngày 23/08/2017.",
+        "url": "../news/bai-viet-08.html",
+        "category": "past"
     }
 ]

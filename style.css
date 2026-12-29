@@ -113,6 +113,16 @@ nav {
     background: #edf3ff;
 }
 
+.drop a.event-sub {
+    padding-left: 28px;
+    font-size: 14px;
+    white-space: normal;
+}
+
+.drop a:has(+ .event-sub):not(.event-sub) {
+    font-weight: 700;
+}
+
 .navitem:hover .drop,.navitem:focus-within .drop,.navitem.open .drop {
     display: block;
 }

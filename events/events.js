@@ -13,12 +13,12 @@ function eventDate(item) {
     return Date.parse(date);
 }
 fetch(new URL('events.json',base)).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(data=>{
-const thumbnail = document.getElementById('latest-conference');
-if (thumbnail) {
+const thumbnails = document.querySelectorAll('#latest-conference, .shortcuts a[href="events/all.html"] img');
+if (thumbnails.length) {
     const latest = data.filter(item => item.category === 'past' && item.image &&
         /hội nghị/i.test(item.title) && Number.isFinite(eventDate(item)))
         .sort((a,b) => eventDate(b) - eventDate(a))[0];
-    if (latest) thumbnail.src = new URL(latest.image,base).href;
+    if (latest) thumbnails.forEach(img => img.src = new URL(latest.image,base).href);
 }
 lists.forEach(list=>{
 const upcoming = list.dataset.events === 'upcoming';

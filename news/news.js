@@ -2,16 +2,27 @@
     const root = new URL('../', document.currentScript.src);
     async function loadNews() {
         const container = document.getElementById('news-list');
-        if (!container) return;
+        const featured = document.getElementById('featured-news');
+        if (!container && !featured) return;
         try {
             const response = await fetch(new URL('news/news.json', root), {cache: 'no-cache'});
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
             const entries = await response.json();
+            const knowledgePhoto = document.querySelector('.shortcuts a[href="news/kien-thuc.html"] img');
+            const organizationPhoto = document.querySelector('.shortcuts a[href="about/organization.html"] img');
+            if (knowledgePhoto || organizationPhoto) {
+                const newest = entries.filter(item => item.image).sort((a,b) =>
+                    (b.publishedAt || b.date || '').localeCompare(a.publishedAt || a.date || ''));
+                const knowledge = newest.find(item => item.category === 'knowledge');
+                const organization = newest.find(item => /giới thiệu hội nha chu|cơ cấu tổ chức|ban chấp hành/i.test(item.title));
+                if (knowledgePhoto && knowledge) knowledgePhoto.src = new URL(knowledge.image, root).href;
+                if (organizationPhoto && organization) organizationPhoto.src = new URL(organization.image, root).href;
+            }
             const articles = entries.filter(item => item.category !== 'knowledge');
             articles.sort((a, b) => (b.publishedAt || b.date || '').localeCompare(a.publishedAt || a.date || ''));
-            const featured = document.getElementById('featured-news');
+            const excluded = new Set(featured?.dataset.exclude?.split(' '));
             if (featured && articles.length) {
-                const links = articles.map(item => {
+                const links = articles.filter(item => !excluded.has(item.url)).map(item => {
                     const link = document.createElement('a');
                     link.className = 'with-photo';
                     link.href = new URL(item.url, root).href;
@@ -23,6 +34,7 @@
                 });
                 featured.replaceChildren(...links);
             }
+            if (!container) return;
             const limit = Number(container.dataset.limit);
             const items = limit > 0 ? articles.slice(0, limit) : articles;
             container.replaceChildren();
@@ -42,7 +54,7 @@
             }
         } catch (error) {
             console.error(error);
-            container.textContent = 'Không tải được tin tức. Hãy kiểm tra news.json và chạy bằng Live Server.';
+            if (container) container.textContent = 'Không tải được tin tức. Hãy kiểm tra news.json và chạy bằng Live Server.';
         }
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadNews);

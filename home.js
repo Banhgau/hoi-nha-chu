@@ -21,3 +21,19 @@ document.querySelector('.subscribe')?.addEventListener('submit', event => {
     event.preventDefault();
     event.target.querySelector('output').textContent = 'Hội chưa mở đăng ký nhận tin qua email.';
 });
+async function updateGalleryPhoto() {
+    const photo = document.querySelector('.shortcuts a[href="thu-vien/anh.html"] img');
+    if (!photo) return;
+    try {
+        const response = await fetch(photo.parentElement.href, {cache: 'no-cache'});
+        if (!response.ok) return;
+        const gallery = new DOMParser().parseFromString(await response.text(), 'text/html');
+        const cards = [...gallery.querySelectorAll('main .news-card')];
+        cards.sort((a,b) => (b.dataset.date || '').localeCompare(a.dataset.date || ''));
+        const source = cards[0]?.querySelector('img')?.getAttribute('src');
+        if (source) photo.src = new URL(source, response.url).href;
+    } catch (error) {
+        console.warn(error);
+    }
+}
+updateGalleryPhoto();
