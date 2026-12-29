@@ -18,13 +18,25 @@ document.querySelector('#lookup').addEventListener('submit', event => {
     document.querySelectorAll('#mc a').forEach(item => item.onclick = () => modal.close());
 });
 const subscribeDialog = document.getElementById('subscribe-dialog');
-document.getElementById('subscribe-link')?.addEventListener('click', event => {
-    if (!subscribeDialog?.showModal || event.ctrlKey || event.metaKey || event.shiftKey) return;
-    event.preventDefault();
-    const frame = subscribeDialog.querySelector('iframe');
-    if (!frame.hasAttribute('src')) frame.src = event.currentTarget.href + '?embedded=true';
-    subscribeDialog.showModal();
+const toEmbedUrl = rawUrl => {
+    const url = new URL(rawUrl, location.href);
+    url.searchParams.set('embedded', 'true');
+    return url.toString();
+};
+
+document.querySelectorAll('.js-form-popup, #subscribe-link').forEach(link => {
+    link.addEventListener('click', event => {
+        if (!subscribeDialog?.showModal || event.ctrlKey || event.metaKey || event.shiftKey) return;
+        event.preventDefault();
+        const frame = subscribeDialog.querySelector('iframe');
+        const titleEl = subscribeDialog.querySelector('h2, h3, .modal-title, form span, form strong');
+        const nextSrc = toEmbedUrl(event.currentTarget.href);
+        if (frame && frame.src !== nextSrc) frame.src = nextSrc;
+        if (titleEl && event.currentTarget.dataset.title) titleEl.textContent = event.currentTarget.dataset.title;
+        subscribeDialog.showModal();
+    });
 });
+
 async function updateGalleryPhoto() {
     const photo = document.querySelector('.shortcuts a[href="thu-vien/anh.html"] img');
     if (!photo) return;

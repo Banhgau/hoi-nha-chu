@@ -89,7 +89,7 @@
 .subscribe h2 {margin:0;color:white;font-size:clamp(21px,2vw,26px);line-height:1.25}
 .subscribe p {margin:6px 0 0;color:#e2f1ff}
 .homepage .subscribe .pill {margin:0;background:white;color:#092961;border:0;padding:13px 24px}
-.subscribe .pill::after {content:'→';margin-left:12px}
+.subscribe .pill::after {content:'';margin-left:12px}
 .homepage .subscribe .pill:hover {background:#e2f1ff}
 .subscribe .pill:focus-visible {outline:3px solid white;outline-offset:4px}
 @media (max-width: 640px) {
@@ -113,3 +113,46 @@
 
 .landing .tile img {height:auto;object-fit:contain}
 .homepage .main [id] {scroll-margin-top:115px}
+.subscribe-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+  min-width: 260px;
+}
+
+.subscribe-actions .pill {
+  text-align: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .subscribe-actions {
+    width: 100%;
+    min-width: 0;
+  }
+}
+.homepage .subscribe-actions {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 10px;
+  min-width: 260px;
+}
+
+.homepage .subscribe-actions .pill {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  white-space: nowrap;
+  width: 100%;
+}
+
+@media (max-width: 640px) {
+  .homepage .subscribe-actions {
+    width: 100%;
+    min-width: 0;
+  }
+}
