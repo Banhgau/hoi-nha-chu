@@ -44,6 +44,9 @@
 .topics a {margin-top:12px}
 .gallery-band,.homepage .vsp-footer,.homepage .top {background:#0c2966;color:white}
 .gallery-band {box-shadow:0 0 0 100vmax #0c2966}
+@media (min-width: 741px) {
+    .gallery-band .shortcuts {grid-template-columns:repeat(3,minmax(0,1fr))}
+}
 .gallery-band a {background:#dfebf9;color:#102850;border-radius:12px;overflow:hidden;display:grid;place-items:center;padding-bottom:10px;font-weight:bold}
 .gallery-band img {width:100%;height:150px;object-fit:cover;margin-bottom:10px}
 .subscribe {padding:28px;gap:12px;flex-wrap:wrap}
@@ -57,3 +60,15 @@
 .homepage .main a:hover {text-decoration:underline}
 @media(max-width:1100px){.homepage .bar {height:auto;flex-wrap:wrap}.homepage header {position:relative}.homepage nav {display:flex;flex-wrap:wrap}.shortcuts {grid-template-columns:repeat(2,1fr)}}
 @media(max-width:740px){.landing,.pair,.audience,.topics,.footlinks,.shortcuts {grid-template-columns:1fr;gap:16px}.homepage .actions {flex-wrap:wrap}.homepage .main {padding-top:24px}.gallery-band a {min-height:100px}.homepage .navitem .drop {left:0;max-width:90vw}.homepage .bar {display:flex}}
+
+.homepage .intro-preview {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+}
+.intro-preview > a {padding: 22px}
+.intro-preview img {height: auto; border-radius: 10px}
+@media (max-width: 740px) {
+    .homepage .intro-preview {grid-template-columns: 1fr}
+    .intro-preview > a {padding-top: 0}
+}
