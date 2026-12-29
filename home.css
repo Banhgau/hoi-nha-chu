@@ -63,11 +63,21 @@
 
 .homepage .intro-preview {
     display: grid;
-    grid-template-columns: 3fr 2fr;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
     align-items: center;
+    background: white;
+    border: 1px solid #dae3ef;
+    border-radius: 15px;
+    overflow: hidden;
 }
+.intro-preview .welcome-text,
 .intro-preview > a {padding: 22px}
-.intro-preview img {height: auto; border-radius: 10px}
+.intro-preview img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
 @media (max-width: 740px) {
     .homepage .intro-preview {grid-template-columns: 1fr}
     .intro-preview > a {padding-top: 0}
