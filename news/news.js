@@ -8,7 +8,21 @@
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
             const entries = await response.json();
             const articles = entries.filter(item => item.category !== 'knowledge');
-            articles.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+            articles.sort((a, b) => (b.publishedAt || b.date || '').localeCompare(a.publishedAt || a.date || ''));
+            const featured = document.getElementById('featured-news');
+            if (featured && articles.length) {
+                const links = articles.map(item => {
+                    const link = document.createElement('a');
+                    link.className = 'with-photo';
+                    link.href = new URL(item.url, root).href;
+                    const photo = document.createElement('img');
+                    photo.src = new URL(item.image, root).href;
+                    photo.alt = '';
+                    link.append(photo, item.title);
+                    return link;
+                });
+                featured.replaceChildren(...links);
+            }
             const limit = Number(container.dataset.limit);
             const items = limit > 0 ? articles.slice(0, limit) : articles;
             container.replaceChildren();
