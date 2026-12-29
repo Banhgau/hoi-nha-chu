@@ -69,11 +69,37 @@
 .news-card img.article-thumb {height:auto;aspect-ratio:16/9;object-fit:contain;background:#edf4fa}
 .homepage .vsp-footer,.homepage .top {background:#0c2966;color:white}
 
-.subscribe {padding:28px;gap:12px;flex-wrap:wrap}
-.subscribe h2 {margin:0}
-.subscribe input {flex:1;min-width:180px}
-.subscribe .pill {margin:0}
-.subscribe output:empty {display:none}
+.homepage .subscribe {
+    display:grid;
+    grid-template-columns:auto 1fr auto;
+    gap:22px;
+    padding:clamp(24px,3vw,40px);
+    color:white;
+    background:radial-gradient(circle at 87% 130%,#ffffff0d 0 17%,transparent 17.2%),
+               linear-gradient(115deg,#092961,#0758aa 76%,#1273bd);
+    border-radius:16px;
+}
+.subscribe .mail-icon {
+    width:66px;
+    padding:14px;
+    border:1px solid #ffffff50;
+    border-radius:18px;
+    background:#ffffff18;
+}
+.subscribe h2 {margin:0;color:white;font-size:clamp(21px,2vw,26px);line-height:1.25}
+.subscribe p {margin:6px 0 0;color:#e2f1ff}
+.homepage .subscribe .pill {margin:0;background:white;color:#092961;border:0;padding:13px 24px}
+.subscribe .pill::after {content:'→';margin-left:12px}
+.homepage .subscribe .pill:hover {background:#e2f1ff}
+.subscribe .pill:focus-visible {outline:3px solid white;outline-offset:4px}
+@media (max-width: 640px) {
+    .homepage .subscribe {grid-template-columns:1fr;gap:14px;text-align:center;justify-items:center}
+    .subscribe .mail-icon {width:48px;padding:9px;border-radius:12px}
+}
+#subscribe-dialog {width:min(680px,94vw);max-width:94vw;max-height:92dvh;padding:0;overflow:hidden}
+#subscribe-dialog form {display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px}
+#subscribe-dialog .pill {margin:0}
+#subscribe-dialog iframe {display:block;width:100%;height:min(650px,70vh);height:min(650px,70dvh);border:0}
 .footlinks {grid-template-columns:repeat(3,1fr);padding:24px 0}
 .footlinks a {display:block;color:white;margin:8px 0}
 .homepage summary {cursor:pointer;font-size:22px;font-weight:bold}

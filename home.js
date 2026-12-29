@@ -17,9 +17,13 @@ document.querySelector('#lookup').addEventListener('submit', event => {
     show('Kết quả tìm kiếm', results.innerHTML || 'Không tìm thấy nội dung phù hợp.');
     document.querySelectorAll('#mc a').forEach(item => item.onclick = () => modal.close());
 });
-document.querySelector('.subscribe')?.addEventListener('submit', event => {
+const subscribeDialog = document.getElementById('subscribe-dialog');
+document.getElementById('subscribe-link')?.addEventListener('click', event => {
+    if (!subscribeDialog?.showModal || event.ctrlKey || event.metaKey || event.shiftKey) return;
     event.preventDefault();
-    event.target.querySelector('output').textContent = 'Hội chưa mở đăng ký nhận tin qua email.';
+    const frame = subscribeDialog.querySelector('iframe');
+    if (!frame.hasAttribute('src')) frame.src = event.currentTarget.href + '?embedded=true';
+    subscribeDialog.showModal();
 });
 async function updateGalleryPhoto() {
     const photo = document.querySelector('.shortcuts a[href="thu-vien/anh.html"] img');

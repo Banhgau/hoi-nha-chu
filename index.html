@@ -11,7 +11,7 @@
    <link rel="stylesheet" href="events/events.css">
    <link rel="stylesheet" href="partners/partners.css">
    <link rel="stylesheet" href="footer.css">
- <link rel="stylesheet" href="home.css?v=thumbs-7"><link rel="icon" type="image/png" sizes="64x64" href="images/favicon.png">
+ <link rel="stylesheet" href="home.css?v=subscribe-9"><link rel="icon" type="image/png" sizes="64x64" href="images/favicon.png">
  </head>
  <body class="homepage">
   <!-- THÔNG TIN LIÊN HỆ -->
@@ -134,8 +134,24 @@
     </div>
   </div>
 </section>
-<form class="subscribe tile"><div><h2>Nhận tin từ Hội Nha Chu Việt Nam</h2>Nhận cập nhật về kiến thức và hội nghị.</div>
-<input type="email" required placeholder="Email của bạn" aria-label="Email của bạn"><button class="pill">Đăng ký</button><output></output></form>
+<section class="subscribe" aria-labelledby="subscribe-title">
+  <svg class="mail-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+    <rect x="3" y="6" width="26" height="20" rx="3"/>
+    <path d="M4 8l12 10L28 8M4 24l9-8m6 0 9 8"/>
+  </svg>
+  <div>
+    <h2 id="subscribe-title">Nhận tin từ Hội Nha Chu Việt Nam</h2>
+    <p>Nhận bài viết chuyên môn và lịch hội nghị mới qua email.</p>
+  </div>
+  <a class="pill" id="subscribe-link" href="https://docs.google.com/forms/d/e/1FAIpQLSdKt2XtET3PIb5ubyR7qEozkKcne71AWvQoY8r9j_rjt94ysg/viewform" aria-haspopup="dialog">Đăng ký</a>
+</section>
+<dialog id="subscribe-dialog" aria-label="Đăng ký nhận tin từ Hội Nha Chu Việt Nam">
+  <form method="dialog">
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdKt2XtET3PIb5ubyR7qEozkKcne71AWvQoY8r9j_rjt94ysg/viewform" target="_blank" rel="noopener">Mở Google Forms ở tab mới ↗</a>
+    <button type="submit" class="pill" autofocus>Đóng</button>
+  </form>
+  <iframe title="Đăng ký nhận tin từ Hội Nha Chu Việt Nam"></iframe>
+</dialog>
 <section class="partners-section" id="partners" aria-labelledby="partners-title">
   <h2 id="partners-title">Đối tác và đơn vị đồng hành</h2>
   <div class="partners-controls"><button type="button" data-partner-prev aria-label="Logo trước">‹</button><div class="partners-track" tabindex="0" aria-label="Danh sách đối tác"></div><button type="button" data-partner-next aria-label="Logo tiếp theo">›</button></div>
@@ -159,7 +175,7 @@
 <div><strong>Giới thiệu</strong><a href="about/history.html">Lịch sử hình thành</a><a href="about/organization.html">Cơ cấu tổ chức</a><a href="about/dieu-le.html">Điều lệ Hội</a></div>
 <div><strong>Chuyên môn</strong><a href="news/kien-thuc.html">Kiến thức</a><a href="news/index.html">Tin tức</a><a href="events/all.html">Hội nghị khoa học</a></div>
 <div><strong>Thư viện và liên hệ</strong><a href="thu-vien/anh.html">Ảnh</a><a href="thu-vien/video.html">Video</a><a href="thu-vien/tai-lieu.html">Tài liệu</a><a href="tel:+842437666300">024 3766 6300</a></div></nav>
-<script src="home.js" defer></script>
+<script src="home.js?v=subscribe-8" defer></script>
 <div class="vsp-footer-bottom">© 2026 Hội Nha Chu Việt Nam. Bảo lưu mọi quyền.</div>
 </footer>
   <!-- HỘP THOẠI -->
