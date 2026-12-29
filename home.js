@@ -33,10 +33,13 @@ document.querySelectorAll('.js-form-popup, #subscribe-link').forEach(link => {
         const nextSrc = toEmbedUrl(event.currentTarget.href);
         if (frame && frame.src !== nextSrc) frame.src = nextSrc;
         if (titleEl && event.currentTarget.dataset.title) titleEl.textContent = event.currentTarget.dataset.title;
+        subscribeDialog.querySelector('form a').href = link.href;
+        subscribeDialog.setAttribute('aria-label', link.dataset.title);
+        frame.title = link.dataset.title;
         subscribeDialog.showModal();
     });
 });
-
+    
 async function updateGalleryPhoto() {
     const photo = document.querySelector('.shortcuts a[href="thu-vien/anh.html"] img');
     if (!photo) return;
