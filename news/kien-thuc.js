@@ -6,9 +6,8 @@ const audiences = new Map([
 function filterKnowledge() {
     const audience = location.hash.slice(1);
     const label = audiences.get(audience);
-    document.getElementById('knowledge-title').textContent = label ? 'Kiến thức – ' + label : 'Kiến thức';
-    for (const card of document.querySelectorAll('[data-audience]')) {
-        card.hidden = Boolean(label) && card.dataset.audience !== audience;
+    for (const section of document.querySelectorAll('[data-audience]')) {
+        section.style.display = label && section.dataset.audience !== audience ? 'none' : '';
     }
 }
 

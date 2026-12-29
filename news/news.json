@@ -1,50 +1,18 @@
 [
     {
-        "title": "Viêm quanh răng mạn tính",
-        "date": "",
-        "image": "news/hinh-cat-doc-qua-vung-quanh-rang.png",
-        "description": "Lê Long Nghĩa, Nguyễn Ngọc Anh, Nguyễn Thị Thu Vân, Cao Hoàng Yến, Nguyễn Viết Đa Đô, Hoàng Bảo Duy 1. ĐẠI CƯƠNG Viêm quanh răng mạn tính (VQRMT), trước kia được gọi là?",
-        "url": "news/bai-viet-01.html",
-        "category": "knowledge"
-    },
-    {
-        "title": "Brush Day & Night tại Hải Dương",
-        "date": "",
-        "image": "news/night1.jpg",
-        "description": "Ngày 29/12/2015 vừa qua, chương trình Brush Day & Night đã tổ chức đợt khám và phỏng vấn lấy số liệu tại trường tiểu học Gia Xuyên, huyện Gia Lộc, tỉnh Hải Dương. Hơn?",
-        "url": "news/bai-viet-02.html",
-        "category": "knowledge"
-    },
-    {
-        "title": "Viêm lợi mạn tính do mảng bám",
-        "date": "",
-        "image": "news/viem-nhu-loi-va-bo-loi.png",
-        "description": "Lợi là thành phần ngoài cùng của vùng quanh răng, lợi tiếp xúc với thức ăn, các vi khuẩn, vi rút, nấm có trong miệng. Lợi có cấu trúc mô và hoạt động tế bào để tự bảo vệ?",
-        "url": "news/bai-viet-03.html",
-        "category": "knowledge"
-    },
-    {
         "title": "Lễ kí kết hợp tác với Quỹ Vật liệu sinh học Hàn Quốc",
         "date": "2018-01-20",
         "image": "news/ki-ket-5.jpg",
         "description": "Sau một thời gian dài chuẩn bị, chiều ngày 9 tháng 12 năm 2017, Bệnh viện Răng hàm mặt Trung ương Hà Nội cùng với Hội Răng hàm mặt Việt Nam đã kí kết bản ghi nhớ 3 bên?",
-        "url": "news/bai-viet-04.html",
+        "url": "news/tin-tuc/ky-ket-hop-tac-quy-vat-lieu-sinh-hoc-han-quoc.html",
         "category": "news"
-    },
-    {
-        "title": "Viêm nha chu ảnh hưởng lớn tới sức khoẻ",
-        "date": "2018-01-29",
-        "image": "news/viem-nha-chu1.jpg",
-        "description": "“ Viêm nha chu làm răng lung lay dần dần sẽ dẫn dến tình trạng mất răng và đây cũng là bệnh lý viêm nhiễm mãn tính có đến 80% người lớn mắc phải. Từ những nghiên cứu?",
-        "url": "news/bai-viet-05.html",
-        "category": "knowledge"
     },
     {
         "title": "Việt Nam lần đầu tiên tổ chức \"Ngày sức khoẻ răng miệng Thế giới”",
         "date": "2018-01-20",
         "image": "news/ngay-suc-khoe-rang-mieng.jpg",
         "description": "Hội Răng Hàm Mặt Việt Nam, Liên đoàn Nha khoa quốc tế phối hợp với Công ty TNHH Quốc tế Unilever Việt Nam tổ chức Lễ hưởng ứng \"Ngày sức khoẻ răng miệng Thế giới (20/3)\"?",
-        "url": "news/bai-viet-06.html",
+        "url": "news/tin-tuc/ngay-suc-khoe-rang-mieng-the-gioi-tai-viet-nam.html",
         "category": "news",
         "publishedAt": "2018-01-20T12:18:46"
     },
@@ -53,7 +21,7 @@
         "date": "2018-01-29",
         "image": "news/le-ra-mat-09.jpg",
         "description": "Thân gửi quý đồng nghiệp. Trong khuôn khổ hoạt động của “hiệp hội RHM Việt Nam” một tổ chức nghề nghiệp lớn nhất nghành nha khoa Việt Nam với gần ….. thành viên và hơn?",
-        "url": "news/bai-viet-07.html",
+        "url": "news/tin-tuc/gioi-thieu-hoi-nha-chu-viet-nam.html",
         "category": "news"
     },
     {
@@ -61,7 +29,7 @@
         "date": "2018-01-20",
         "image": "news/videc-10.jpg",
         "description": "LẾ KHAI MẠC HỘI NGHỊ KHOA HỌC & TRIỂN LÃM QUỐC TẾ RĂNG HÀM MẶT LẦN THỨ X/ VIDEC 10 Hà Nội, ngày 23.8.2017 TS. Trần Cao Bính Tổng thư ký Hội RHMVN Được sự đồng ý của Ban?",
-        "url": "news/bai-viet-08.html",
+        "url": "news/tin-tuc/khai-mac-hoi-nghi-videc-10.html",
         "category": "news"
     },
     {
@@ -69,7 +37,7 @@
         "date": "2018-01-20",
         "image": "news/tin-hoi-1.png",
         "description": "Nhận lời mời của ban tổ chức Diễn đàn Nha khoa Trung Quốc – ASEAN lần thứ 4 (CAFD), Bệnh viện Răng Hàm Mặt TW Hà Nội phối hợp cùng Hội Răng Hàm Mặt Việt Nam tổ chức đoàn?",
-        "url": "news/bai-viet-12.html",
+        "url": "news/tin-tuc/bv-rhm-tw-ha-noi-du-dien-dan-trung-quoc-asean-lan-4.html",
         "category": "news",
         "publishedAt": "2018-01-20T11:59:11"
     },
@@ -78,7 +46,7 @@
         "date": "2018-01-20",
         "image": "news/tin-hoi-2.png",
         "description": "Diễn đàn nha khoa ASEAN- Trung quốc (the 3 rd China- Asean Forum on Dentistry) được tổ chức tại Nam Ninh Trung Quốc từ ngày 11 đến ngày 13 tháng 10 năm 2012. Nhận lời?",
-        "url": "news/bai-viet-11.html",
+        "url": "news/tin-tuc/dien-dan-nha-khoa-asean-trung-quoc.html",
         "category": "news",
         "publishedAt": "2018-01-20T12:01:36"
     },
@@ -87,7 +55,7 @@
         "date": "2018-01-20",
         "image": "news/tin-hoi-3.jpg",
         "description": "Ngày 30.5.2013 tại Trung tâm Hội Nghị Quốc Tế, 11 Lê Hồng Phong Hà Nội, Hội Răng hàm mặt Việt Nam phối hợp với Bệnh viện Răng Hàm Mặt TWHN, đã tổ chức Hội nghị khoa học?",
-        "url": "news/bai-viet-10.html",
+        "url": "news/tin-tuc/hoi-nghi-nha-khoa-the-gioi-fdi-102-new-delhi.html",
         "category": "news",
         "publishedAt": "2018-01-20T12:03:39"
     },
@@ -96,7 +64,7 @@
         "date": "2018-01-20",
         "image": "news/tin-hoi-6.png",
         "description": "Được sự đồng ý của của Bộ Y tế, Ban Đối Ngoại TW Đảng và các Ban ngành, Hội Răng Hàm Mặt Việt Nam (Hội RHMVN) và Bệnh viện Răng Hàm Mặt Trung ương Hà Nội (BVRHMTWHN) với?",
-        "url": "news/bai-viet-09.html",
+        "url": "news/tin-tuc/trien-lam-hoi-nghi-khoa-hoc-rang-ham-mat-quoc-gia.html",
         "category": "news",
         "publishedAt": "2018-01-20T12:10:59"
     }

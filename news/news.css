@@ -1,5 +1,13 @@
 /* TIN TỨC VÀ HOẠT ĐỘNG */
 .news-section { margin: 40px 0; }
+.news-section [data-audience] { margin-bottom: 32px; }
+.news-section [data-audience] > h3 {
+    font-family: inherit;
+    font-size: 1.25rem;
+    line-height: 1.5;
+    color: #0a2a6b;
+    margin: 0 0 16px;
+}
 .news-section h2 { font-size: 28px; color: #0a2a6b; margin-bottom: 24px; }
 .news-grid {
     display: grid;

@@ -8,17 +8,14 @@
             const response = await fetch(new URL('news/news.json', root), {cache: 'no-cache'});
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
             const entries = await response.json();
-            const knowledgePhoto = document.querySelector('.shortcuts a[href="news/kien-thuc.html"] img');
             const organizationPhoto = document.querySelector('.shortcuts a[href="about/organization.html"] img');
-            if (knowledgePhoto || organizationPhoto) {
+            if (organizationPhoto) {
                 const newest = entries.filter(item => item.image).sort((a,b) =>
                     (b.publishedAt || b.date || '').localeCompare(a.publishedAt || a.date || ''));
-                const knowledge = newest.find(item => item.category === 'knowledge');
                 const organization = newest.find(item => /giới thiệu hội nha chu|cơ cấu tổ chức|ban chấp hành/i.test(item.title));
-                if (knowledgePhoto && knowledge) knowledgePhoto.src = new URL(knowledge.image, root).href;
                 if (organizationPhoto && organization) organizationPhoto.src = new URL(organization.image, root).href;
             }
-            const articles = entries.filter(item => item.category !== 'knowledge');
+            const articles = entries;
             articles.sort((a, b) => (b.publishedAt || b.date || '').localeCompare(a.publishedAt || a.date || ''));
             const excluded = new Set(featured?.dataset.exclude?.split(' '));
             if (featured && articles.length) {
