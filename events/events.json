@@ -1,0 +1,20 @@
+[
+  {
+    "category": "past",
+    "title": "Hội nghị Nha chu Châu Á Thái Bình Dương lần thứ 15 (APSP 2024)",
+    "description": "Hội nghị lần đầu tiên tổ chức tại Việt Nam.",
+    "image": "apsp-2024.png",
+    "url": "apsp-2024.html",
+    "date": "2024"
+  },
+  {
+    "category": "upcoming",
+    "title": "Sự kiện sắp diễn ra (mẫu)",
+    "description": "Nội dung minh họa, chưa phải thông báo chính thức.",
+    "image": "poster.svg",
+    "url": "su-kien-mau.html",
+    "date": "Đang cập nhật",
+    "location": "Đang cập nhật",
+    "registration": "register.html"
+  }
+]

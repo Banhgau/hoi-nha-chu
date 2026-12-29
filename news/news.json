@@ -1,0 +1,50 @@
+[
+    {
+        "title":  "Viêm quanh răng mạn tính",
+        "date":  "",
+        "image":  "news/hinh-cat-doc-qua-vung-quanh-rang.png",
+        "description":  "Bài viết của Hội về viêm quanh răng mạn tính thuộc nhóm kiến thức nha chu. Bạn có thể mở bài gốc để đọc nội dung chuyên môn đầy đủ.",
+        "url":  "news/bai-viet-01.html",
+        "category":  "knowledge"
+    },
+    {
+        "title":  "Brush Day \u0026 Night tại Hải Dương",
+        "date":  "",
+        "image":  "news/night1.jpg",
+        "description":  "Ngày 29/12/2015, nhóm thực hiện chương trình đến Trường Tiểu học Gia Xuyên, huyện Gia Lộc, Hải Dương để khám và phỏng vấn học sinh. Hoạt động này giúp nhóm thu thập dữ liệu về thói quen chăm sóc răng miệng.",
+        "url":  "news/bai-viet-02.html",
+        "category":  "knowledge"
+    },
+    {
+        "title":  "Viêm lợi mạn tính do mảng bám",
+        "date":  "",
+        "image":  "news/viem-nhu-loi-va-bo-loi.png",
+        "description":  "Trong chuyên mục kiến thức, Hội dành một bài riêng cho tình trạng viêm lợi kéo dài liên quan đến mảng bám trên răng.",
+        "url":  "news/bai-viet-03.html",
+        "category":  "knowledge"
+    },
+    {
+        "title":  "Lễ kí kết hợp tác với Quỹ Vật liệu sinh học Hàn Quốc",
+        "date":  "2018-01-20",
+        "image":  "news/ki-ket-5.jpg",
+        "description":  "Hội giới thiệu lễ ký kết với Quỹ Vật liệu sinh học Hàn Quốc trong nhóm tin về hoạt động hợp tác quốc tế.",
+        "url":  "news/bai-viet-04.html",
+        "category":  "news"
+    },
+    {
+        "title":  "Viêm nha chu ảnh hưởng lớn tới sức khoẻ",
+        "date":  "2018-01-29",
+        "image":  "news/viem-nha-chu1.jpg",
+        "description":  "Bệnh nha chu và sức khỏe toàn thân.",
+        "url":  "news/bai-viet-05.html",
+        "category":  "knowledge"
+    },
+    {
+        "title":  "Việt Nam lần đầu tiên tổ chức “Ngày sức khoẻ răng miệng Thế giới”",
+        "date":  "2018-01-20",
+        "image":  "news/ngay-suc-khoe-rang-mieng.jpg",
+        "description":  "Lần đầu tiên Việt Nam hưởng ứng ngày 20/3 với chủ đề “Răng tốt cho cuộc sống tươi đẹp”.",
+        "url":  "news/bai-viet-06.html",
+        "category":  "news"
+    }
+]

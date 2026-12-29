@@ -1,0 +1,10 @@
+/* Footer mới: bố cục thông tin Hội, không có bản đồ. */
+.vsp-footer{background:#0a2a6b;color:#fff;padding:38px 24px 0;line-height:1.7;font-size:15px}
+.vsp-footer .vsp-footer-inner{max-width:1200px;margin:auto;display:flex;align-items:center;gap:32px;padding-bottom:30px}
+.vsp-footer .vsp-footer-logo{display:block;flex:0 0 500px;background:#fff;border-radius:10px;padding:14px;box-sizing:border-box}
+.vsp-footer .vsp-footer-logo img{display:block;width:100%;height:auto;object-fit:contain}
+.vsp-footer h2{font-size:23px;line-height:1.35;margin:0 0 3px;color:#fff}
+.vsp-footer .vsp-footer-en{font-size:14px;letter-spacing:.5px;margin:0 0 15px;color:#dbeafe}
+.vsp-footer p{margin:4px 0;color:#fff}.vsp-footer a{color:inherit}.vsp-footer a:hover{text-decoration:underline}
+.vsp-footer .vsp-footer-bottom{border-top:1px solid #ffffff30;max-width:1200px;margin:auto;padding:14px 0;text-align:center;font-size:13px;color:#dbeafe}
+@media(max-width:650px){.vsp-footer .vsp-footer-inner{flex-direction:column;align-items:flex-start;gap:18px}.vsp-footer .vsp-footer-logo{flex:auto;width:min(230px,100%)}.vsp-footer h2{font-size:19px}}

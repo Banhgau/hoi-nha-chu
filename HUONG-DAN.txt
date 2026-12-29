@@ -1,0 +1,7 @@
+1. Chép thư mục news vào cạnh index.html hiện tại.
+2. Mở chen-vao-index.html, sao chép nội dung vào trước </main> của trang chủ.
+3. Thêm <link rel="stylesheet" href="news/news.css"> trước </head> của trang chủ.
+4. Đổi link Tin tức trong menu thành href="news/index.html" và bỏ class preview nếu có.
+5. Thay ảnh mẫu: trang chủ dùng images/ten-anh.jpg, các trang trong news dùng ../images/ten-anh.jpg.
+6. Sửa tiêu đề, ngày đăng, mô tả ở trang chủ và news/index.html; sửa nội dung chi tiết trong từng bài.
+Các trang news dùng header/footer V5, chưa có chỉnh sửa riêng mới nhất của bạn. Không ghi đè index.html hoặc style.css hiện tại.
