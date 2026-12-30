@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kh?ng t?m th?y trang | H?i Nha Chu Vi?t Nam</title>
+  <script>
+    const articles = [
+    "news/kien-thuc/bac-si/viem-quanh-rang-man-tinh.html",
+    "news/kien-thuc/cong-dong/brush-day-night-hai-duong.html",
+    "news/kien-thuc/bac-si/viem-loi-man-tinh-do-mang-bam.html",
+    "news/tin-tuc/ky-ket-hop-tac-quy-vat-lieu-sinh-hoc-han-quoc.html",
+    "news/kien-thuc/cong-dong/viem-nha-chu-anh-huong-suc-khoe.html",
+    "news/tin-tuc/ngay-suc-khoe-rang-mieng-the-gioi-tai-viet-nam.html",
+    "news/tin-tuc/gioi-thieu-hoi-nha-chu-viet-nam.html",
+    "news/tin-tuc/khai-mac-hoi-nghi-videc-10.html",
+    "news/tin-tuc/trien-lam-hoi-nghi-khoa-hoc-rang-ham-mat-quoc-gia.html",
+    "news/tin-tuc/hoi-nghi-nha-khoa-the-gioi-fdi-102-new-delhi.html",
+    "news/tin-tuc/dien-dan-nha-khoa-asean-trung-quoc.html",
+    "news/tin-tuc/bv-rhm-tw-ha-noi-du-dien-dan-trung-quoc-asean-lan-4.html"
+];
+    const oldArticle = location.pathname.match(/^(.*\/)news\/(?:(?:tin-tuc|kien-thuc\/(?:bac-si|cong-dong))\/)?bai-viet-(\d{2})\.html$/);
+    if (oldArticle) {
+      const article = articles[Number(oldArticle[2]) - 1];
+      if (article) {
+        location.replace(oldArticle[1] + article + location.search + location.hash);
+      }
+    }
+  </script>
+</head>
+<body style="font: 16px/1.65 'Segoe UI', Arial, sans-serif; color: #0a2a6b; margin: 8%">
+  <h1>Kh?ng t?m th?y trang</h1>
+  <a href="/hoi-nha-chu/">V? trang ch?</a>
+</body>
+</html>
