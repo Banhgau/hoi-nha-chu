@@ -1,22 +1,12 @@
 [
   {
-    "name": "Đối tác mẫu 1",
-    "image": "logo-1.svg",
-    "url": ""
+    "name": "Asian Pacific Society of Periodontology",
+    "image": "aps.png",
+    "url": "https://www.apsperio.org/index.html"
   },
   {
-    "name": "Đối tác mẫu 2",
-    "image": "logo-2.svg",
-    "url": ""
-  },
-  {
-    "name": "Đối tác mẫu 3",
-    "image": "logo-3.svg",
-    "url": ""
-  },
-  {
-    "name": "Đối tác mẫu 4",
-    "image": "logo-4.svg",
-    "url": ""
+    "name": "Hội Răng Hàm Mặt Việt Nam (VOSA)",
+    "image": "vosa.jpg",
+    "url": "https://vosa.org.vn/"
   }
 ]
